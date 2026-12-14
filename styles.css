@@ -28,44 +28,56 @@ header {
 }
 
 #myAddress {
-
+	font-style:;
+        line-height:	
 }
 
 #myAddress h2 {
-
+	color:;
+	margin-bottom:
 }
 
 /* Navigation */
 .main-navigation {
-
+	text-align:;
+	font-size:;	
 }
 
 .main-navigation a {
-
+	color:;
+	text-decoration:;
 }
 
 .main-navigation a:hover {
+	red
 
 }
 
 /* Main content */
 main {
-
+	width:;
+	margin: 30px auto
 }
 
 /* Sections */
 section {
-
+	background color:;
+	padding;;
+	margin-bottom;;
+	border-radius: 8px;
+	border-left: 4px solid #3498db
 }
 
 /* Section headings */
 .highlighted {
-
+	color:;
+	border-bottom:;
+	padding-bottom:
 }
 
 /* Lists */
 ul {
-
+	line-height:;
 }
 
 /* Tables */
@@ -78,5 +90,9 @@ table, td, th {
 
 /* Footer */
 footer {
-
+	background-color:;
+	color:;
+	text-align:;
+	padding:;
+	margin-top:;
 }

@@ -56,12 +56,13 @@ header {
 /* Main content */
 main {
 	text-align: left;
-	width: 40px;
+	max-width: 940px;
 	margin: 30px auto;
 }
 
 main, section {
     text-align: left;
+    max-width: 940px;
     margin-left: 40px;
     margin-right: auto;
 }

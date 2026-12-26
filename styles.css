@@ -9,7 +9,7 @@ body {
 
 /* Header */
 header {
-    background-color: #ffffff;
+    background-color: #fff5f4;
     padding: 25px;
 }
 
@@ -29,12 +29,12 @@ header {
 
 #myAddress {
 	font-style:;
-        line-height:	
+        line-height:;
 }
 
 #myAddress h2 {
-	color:;
-	margin-bottom:
+	color: blue;
+	margin-bottom: 3px;
 }
 
 /* Navigation */

@@ -71,7 +71,7 @@ section {
         text-align: left;
 	background-color: #085C36;
 	padding: 12px;
-	max-width;
+	width: 100%;
 	margin-bottom: 10px;
 	border-radius: 8px;
 	border-left: 4px solid #3498db;

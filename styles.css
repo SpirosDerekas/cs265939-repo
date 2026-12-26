@@ -55,6 +55,7 @@ header {
 
 /* Main content */
 main {
+	text-align: left;
 	width: 40px;
 	margin: 30px auto;
 }

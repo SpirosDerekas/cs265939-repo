@@ -64,12 +64,12 @@ main, section {
     text-align: left;
     margin-left: 40px;
     margin-right: auto;
+    background-color: #00290A;
 }
 
 /* Sections */
 section {
-        text-align: left;	
-	background color: #00290A;
+        text-align: left;
 	padding: 12px;
 	margin-bottom: 10px;
 	border-radius: 8px;

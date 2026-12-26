@@ -44,7 +44,7 @@ header {
 }
 
 .main-navigation a {
-	color: #3fd4;
+	color: red;
 	text-decoration: underline;
 }
 
@@ -92,7 +92,7 @@ table, td, th {
 footer {
 	background-color: #3fd4;
 	color: #333333;
-	text-align: center;
+	text-align:;
 	padding: 3px;
 	margin-top: 3px;
 }

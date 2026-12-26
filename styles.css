@@ -62,31 +62,35 @@ main {
 /* Sections */
 section {
 	background color: #3fd4;
-	padding: 4px;
-	margin-bottom: 4px;
+	padding: 12px;
+	margin-bottom: 10px;
 	border-radius: 8px;
 	border-left: 4px solid #3498db;
 }
 
 /* Section headings */
 .highlighted {
-	color: #3fd4;
-	border-bottom: 4px;
-	padding-bottom: 3px auto;
+    	color: #2c3e50;
+    	border-bottom: 2px solid #3498db;
+    	padding-bottom: 4px;
 }
 
 /* Lists */
 ul {
-	line-height: 10px;
+ 	line-height: 1.6;
 }
 
 /* Tables */
-table, td, th {
-    border: 1px solid #a0a0a0;
-    border-collapse: collapse;
-    margin-left: 40px;
-    padding: 8px;
+table {
+    	border-collapse: collapse;
+    	margin-left: 40px;
 }
+
+table, td, th {
+    	border: 1px solid #a0a0a0;
+    	padding: 8px;
+    	border-radius: 8px;
+    	border-left: 4px solid #3498db;
 
 /* Footer */
 footer {
